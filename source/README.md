@@ -21,7 +21,7 @@ page. That is why the layout code only controls what sits *around* each crop.
 
 The official IOAA problem and solution papers are kept outside this repository
 in the sibling directory `../IOAA Source Papers/`. It holds 107 theory and
-data-analysis PDFs and 74 observation-round PDFs under `observation/`.
+data-analysis PDFs and 75 observation-round PDFs under `observation/`.
 
 All source-paper tools resolve that location relative to the repository. Set
 `IOAA_PAPERS_DIR` to an absolute path to use an archive stored elsewhere.
@@ -31,7 +31,7 @@ All source-paper tools resolve that location relative to the repository. Set
 | File | Role |
 |---|---|
 | `../IOAA Source Papers/` | External archive containing the 107 official IOAA theory and data-analysis source PDFs. |
-| `../IOAA Source Papers/observation/` | External archive containing 74 observation-round PDFs (planetarium, sky map / naked eye, telescope, night and day), 2007-2026. The crop book does not use them. |
+| `../IOAA Source Papers/observation/` | External archive containing 75 observation-round PDFs (planetarium, sky map / naked eye, telescope, night and day), 2007-2026. The crop book does not use them. |
 | `paper_paths.py` | Resolves the external archive, with an `IOAA_PAPERS_DIR` override. |
 | `classify_obs.tsv` | 80 observation problems classified into the same 14 chapters, with round codes `OBS-PLAN` / `OBS-SKY` / `OBS-TEL`. Used by the LaTeX edition only. |
 | `classify_*.tsv` | The editorial content. One row per problem: `year, round(TH/DA), label, title, points, chapter(1-14), tag, secondary-chapter`. 341 rows, in five-year blocks. **Edit these to re-file a problem into a different chapter, retitle it, or change its order.** |
